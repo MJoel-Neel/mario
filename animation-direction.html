@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyframes</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .sky {
+            background-color: skyblue;
+            width: 100%;
+            height: 30vh;
+        }
+
+        .grass {
+            background-color: green;
+            width: 100%;
+            height: 30vh;
+        }
+
+        .road {
+            background-color: dimgrey;
+            width: 100%;
+            height: 35vh;
+            justify-content: center;
+            align-content: center;
+            border-top: 10px solid grey;
+            border-bottom: 10px solid grey;
+            position: relative;
+        }
+
+        .lines {
+            margin: auto 0;
+            width: 100%;
+            border: 4px dashed white;
+            height: 0px;
+        }
+
+        .road .mario {
+            width: 160px;
+            position: absolute;
+            left: 0px;
+            top: -15%;
+            animation-name: drive;
+            animation-duration: 5s;
+            animation-fill-mode: both;
+            animation-iteration-count: infinite;
+            /*
+            */
+        }
+
+        .luigi {
+            width: 150px;
+            position: absolute;
+            left: 0px;
+            bottom: 15%;
+            animation-name: drive;
+            animation-duration: 5s;
+            animation-fill-mode: both;
+            animation-direction: alternate-reverse;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes drive {
+            from {
+                transform: translateX(-200px);
+            }
+
+            to {
+                transform: translateX(700px);
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sky"></div>
+    <div class="grass"></div>
+    <div class="road">
+        <img class="mario" src="img/mario.png" alt="">
+        <div class="lines"></div>
+        <img class="luigi" src="img/mario.png" alt="">
+    </div>
+
+</body>
+
+</html>
